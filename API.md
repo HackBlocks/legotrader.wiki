@@ -12,7 +12,7 @@
 | __title__  |  The title of the listing  |  String  | City Scapes | true |
 | __description__  |  The description of the lsiting  |  String  | A beautiful set from the latest collection... | false |
 | __imageUrl__  |  An image URL of the listing  |  String  | http://aws.com/bucket/images/listing/1/1.jpg | false |
-| __collection__  |  The collection name from the manufacturer  |  String  | Star Wars | false |
+| __category__  |  The collection name from the manufacturer  |  String  | Star Wars | false |
 | __location__  |  The zipcode of where the lego set is located  |  String  | 20000 | true |
 | __email__  |  The email address of the user that created the listing  |  String  | me@example.com | true |
 
