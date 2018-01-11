@@ -42,16 +42,16 @@
 
 ## Get Listings
 `/listings` GET
-returns an array of listings. The results can be filtered by userId, category, or zipcode
+returns an array of listings. The results can be filtered by userId, category, or zip code
 
 
 #### Parameters
 
 | param |   description   | data type | examples | required |
 |------------|-----------|------------|-----------|-----------|
-| __:userId__ |  The id of the user that created the lisiting | String | 1000 | false |
-| __collection__  |  The collection name from the manufacturer  |  String  | Star Wars | false |
-| __location__  |  The zipcode of where the lego sets are located  |  String  | 20000 | false |
+| __:userId__ |  The id of the user that created the listing | String | 1000 | false |
+| __category__  |  The category name from the manufacturer  |  String  | Star Wars | false |
+| __location__  |  The zip code of where the lego sets are located  |  String  | 20000 | false |
 
 
 #### Request Format to get a user's listings
