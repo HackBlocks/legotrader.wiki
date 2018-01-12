@@ -85,7 +85,7 @@ returns an array of listings. The results can be filtered by userId, category, z
 #### Request Format to get listings from a category
 ```JSON
 {
-  "collection": "Star Wars"
+  "category": "Star Wars"
 }
 ```
 
@@ -95,24 +95,32 @@ returns an array of listings. The results can be filtered by userId, category, z
 ```JSON
 [
     {
-      "userId": "1002",
-      "listingId": "2",
-      "title": "Luke",
-      "description": "Luke Skywalker's...",
-      "imageUrl": "http://aws.com/bucket/images/listing/1/1.jpg",
-      "collection": "City",
-      "location": 2000,
-      "email": "me2@example.com"
+        "_id": "5a590b8868bfac731cec4d85",
+        "title": "Star Wars Boba Fett",
+        "description": "Brand new. My kid wanted Batman.",
+        "condition": "New",
+        "category": "Star Wars",
+        "username": "SuburbanDad",
+        "email": "bob@bob.com",
+        "zipCode": "52645",
+        "legoSetCode": "4D1F56",
+        "imageUrl": "http://aws.com/bucket/images/listing/1/3.jpg",
+        "__v": 0,
+        "createdAt": "2018-01-12T19:24:56.463Z"
     },
-     {
-      "userId": "1003",
-      "listingId": "4",
-      "title": "Death Star",
-      "description": "One of the first...",
-      "imageUrl": "http://aws.com/bucket/images/listing/4/1.jpg",
-      "collection": "Star Wars",
-      "location": 2000,
-      "email": "me2@example.com"
+    {
+        "_id": "5a590b4868bfac731cec4d84",
+        "title": "Star Wars Luke's Island",
+        "description": "Brand new. My kid wanted Batman.",
+        "condition": "New",
+        "category": "Star Wars",
+        "username": "SuburbanDad",
+        "email": "bob@bob.com",
+        "zipCode": "52645",
+        "legoSetCode": "444F56",
+        "imageUrl": "http://aws.com/bucket/images/listing/1/2.jpg",
+        "__v": 0,
+        "createdAt": "2018-01-12T19:23:52.845Z"
     }
 ]
 ```
