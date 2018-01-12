@@ -8,15 +8,14 @@
 
 | param |   description   | data type | examples | required |
 |------------|-----------|------------|-----------|-----------|
-| __:userId__ |  The id of the user creating the lisiting | String | 1000 | true |
+| __:userId__ |  The id of the user creating the listing | String | 1000 | true |
 | __title__  |  The title of the listing  |  String  | City Scapes | true |
-| __description__  |  The description of the lsiting  |  String  | A beautiful set from the latest collection... | false |
+| __description__  |  The description of the listing  |  String  | A beautiful set from the latest collection... | false |
 | __imageUrl__  |  An image URL of the listing  |  String  | http://aws.com/bucket/images/listing/1/1.jpg | false |
 | __category__  |  The collection name from the manufacturer  |  String  | Star Wars | false |
-| __location__  |  The zipcode of where the lego set is located  |  String  | 20000 | true |
+| __location__  |  The zip code of where the lego set is located  |  String  | 20000 | true |
 | __email__  |  The email address of the user that created the listing  |  String  | me@example.com | true |
-
-
+| __legoSetCode__  |  The Lego set code for the listing  |  String  | P42F36 | false |
 #### Request Format
 ```JSON
 {
@@ -42,7 +41,7 @@
 
 ## Get Listings
 `/listings` GET
-returns an array of listings. The results can be filtered by userId, category, or zip code
+returns an array of listings. The results can be filtered by userId, category, zip code, or legoSetCode
 
 
 #### Parameters
@@ -52,6 +51,7 @@ returns an array of listings. The results can be filtered by userId, category, o
 | __:userId__ |  The id of the user that created the listing | String | 1000 | false |
 | __category__  |  The category name from the manufacturer  |  String  | Star Wars | false |
 | __location__  |  The zip code of where the lego sets are located  |  String  | 20000 | false |
+| __legoSetCode__  |  The Lego set code for the listing  |  String  | P42F36 | false |
 
 
 #### Request Format to get a user's listings
@@ -73,8 +73,10 @@ returns an array of listings. The results can be filtered by userId, category, o
       "description": "A beautiful set from the latest collection...",
       "imageUrl": "http://aws.com/bucket/images/listing/1/1.jpg",
       "collection": "City",
-      "location": 2030,
-      "email": "me@example.com"
+      "location": "2030",
+      "legoSetCode: "XP#BN2",
+      "email": "me@example.com",
+      "createAt: 
     }
 ]
 ```
