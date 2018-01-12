@@ -42,23 +42,23 @@
 
 ## Get Listings
 `/listings` GET
-returns an array of listings. The results can be filtered by userId, category, zip code, or legoSetCode
+returns an array of listings. The results can be filtered by _id, category, zip code, or legoSetCode
 
 
 #### Parameters
 
 | param |   description   | data type | examples | required |
 |------------|-----------|------------|-----------|-----------|
-| __:userId__ |  The id of the user that created the listing | String | 1000 | false |
+| __"_id"__ |  The id of the listing | String | "5a590b8868bfac731cec4d85" | false |
 | __category__  |  The category name from the manufacturer  |  String  | Star Wars | false |
 | __location__  |  The zip code of where the lego sets are located  |  String  | 20000 | false |
 | __legoSetCode__  |  The Lego set code for the listing  |  String  | P42F36 | false |
 
 
-#### Request Format to get a user's listings
+#### Request Format to get a specific listing
 ```JSON
 {
-  "userId": "1000"
+  "_id": "5a590b8868bfac731cec4d85"
 }
 ```
 
@@ -68,16 +68,18 @@ returns an array of listings. The results can be filtered by userId, category, z
 ```JSON
 [
     {
-      "userId": "1000",
-      "listingId": "1",
-      "title": "City Scapes",
-      "description": "A beautiful set from the latest collection...",
-      "imageUrl": "http://aws.com/bucket/images/listing/1/1.jpg",
-      "collection": "City",
-      "location": "2030",
-      "legoSetCode: "XP#BN2",
-      "email": "me@example.com",
-      "createAt: 
+        "_id": "5a590b8868bfac731cec4d85",
+        "title": "Star Wars Boba Fett",
+        "description": "Brand new. My kid wanted Batman.",
+        "condition": "New",
+        "category": "Star Wars",
+        "username": "SuburbanDad",
+        "email": "bob@bob.com",
+        "zipCode": "52645",
+        "legoSetCode": "4D1F56",
+        "imageUrl": "http://aws.com/bucket/images/listing/1/3.jpg",
+        "__v": 0,
+        "createdAt": "2018-01-12T19:24:56.463Z"
     }
 ]
 ```
