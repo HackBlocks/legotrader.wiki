@@ -36,9 +36,7 @@
 
 `status: 201`
 ```JSON
-{
-  "listingId": "1234"
-}
+
 ```
 
 
