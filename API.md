@@ -51,7 +51,7 @@ returns an array of listings. The results can be filtered by _id, category, zip 
 |------------|-----------|------------|-----------|-----------|
 | ___id__ |  The id of the listing | String | "5a590b8868bfac731cec4d85" | false |
 | __category__  |  The category name from the manufacturer  |  String  | Star Wars | false |
-| __location__  |  The zip code of where the lego sets are located  |  String  | 20000 | false |
+| __zipCode__  |  The zip code of where the lego sets are located  |  String  | 20000 | false |
 | __legoSetCode__  |  The Lego set code for the listing  |  String  | P42F36 | false |
 
 
@@ -135,13 +135,13 @@ returns an array of listings. The results can be filtered by _id, category, zip 
 
 | param |   description   | data type | examples | required |
 |------------|-----------|------------|-----------|-----------|
-| __:listingId__ |  The id of the listing to be deleted | String | 1000 | true |
+| ___id__ |  The id of the listing to be deleted | String | 1000 | true |
 
 
 #### Request Format
 ```JSON
 {
-  "listingId": "1000"
+  "_id": "5a590b8868bfac731cec4d85"
 }
 
 ```
