@@ -49,7 +49,7 @@ returns an array of listings. The results can be filtered by _id, category, zip 
 
 | param |   description   | data type | examples | required |
 |------------|-----------|------------|-----------|-----------|
-| __"_id"__ |  The id of the listing | String | "5a590b8868bfac731cec4d85" | false |
+| ___id__ |  The id of the listing | String | "5a590b8868bfac731cec4d85" | false |
 | __category__  |  The category name from the manufacturer  |  String  | Star Wars | false |
 | __location__  |  The zip code of where the lego sets are located  |  String  | 20000 | false |
 | __legoSetCode__  |  The Lego set code for the listing  |  String  | P42F36 | false |
