@@ -20,13 +20,15 @@
 #### Request Format
 ```JSON
 {
-  "userId": "1000",
-  "title": "City Scapes",
-  "description": "A beautiful set from the latest collection...",
-  "imageUrl": "http://aws.com/bucket/images/listing/1/1.jpg",
-  "collection": "Star Wars",
-  "location": "2000",
-  "email": "me@example.com"
+    "title": "Star Wars Boba Fett",
+    "description": "Brand new. My kid wanted Batman.",
+    "condition": "New",
+    "category": "Star Wars",
+    "username": "SuburbanDad",
+    "email": "bob@bob.com",
+    "zipCode": "52645",
+    "legoSetCode": "4D1F56",
+    "imageUrl": "http://aws.com/bucket/images/listing/1/3.jpg"
 }
 
 ```
