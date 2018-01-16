@@ -164,7 +164,6 @@
 7. Start the node server by running ```npm run server-dev```
 
 ## Next Phase Features
-* Next Phase Features
 * User Login & Account
 * OAuth via Passport
 * CRUD functionality for users
