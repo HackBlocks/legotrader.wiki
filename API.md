@@ -163,4 +163,17 @@
 6. Start the React server by running ```npm run react-server```
 7. Start the node server by running ```npm run server-dev```
 
+## Next Phase Features
+* Next Phase Features
+* User Login & Account
+* OAuth via Passport
+* CRUD functionality for users
+* Create, Read, Update, Delete listings
+* User Profile 
+* Dynamic searching 
+* Page refresh capability
+* Use mapping API to utilize location information 
+* Chat 
+* “Build” meetups
+* Enhanced UI
 
