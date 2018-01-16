@@ -54,8 +54,7 @@
 
 
 ## Get Listings
-`https://localhost:8080/listins?_id=5a5d4b287a813f83b4332760` GET
-returns an array of listings. The results can be filtered by _id, category, zip code, or legoSetCode
+/listings GET returns an array of listings. The results can be filtered by _id, category, zip code, or legoSetCode
 
 
 #### Parameters
@@ -70,9 +69,7 @@ returns an array of listings. The results can be filtered by _id, category, zip 
 
 #### Request Format to get a specific listing
 ```JSON
-{
-  "_id": "5a590b8868bfac731cec4d85"
-}
+http://localhost:8080/listings/?_id=5a5d4b287a813f83b4332760
 ```
 
 #### Response Format
