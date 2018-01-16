@@ -34,7 +34,7 @@
 ```
 #### Response Format
 
-`status: 201`
+`status: 200`
 ```JSON
 
 ```
