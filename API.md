@@ -12,8 +12,8 @@
 | __description__  |  The description of the listing  |  String  | A beautiful set from the latest collection... | false |
 | __condition__  |  The condition of the listing  |  String  | Used | false |
 | __category__  |  The category of the listing  |  String  | Batman | true |
+| __username__  |  The name of the user creating the listing  |  String  | Gerty Smith | true |
 | __email__  |  The email address of the user that created the listing  |  String  | me@example.com | true |
-| __category__  |  The collection name from the manufacturer  |  String  | Star Wars | false |
 | __zipCode__  |  The zip code of where the lego set is located  |  String  | 20000 | true |
 | __legoSetCode__  |  The Lego set code for the listing  |  String  | P42F36 | false |
 | __imageUrl__  |  An image URL of the listing  |  String  | http://aws.com/bucket/images/listing/1/1.jpg | false |
