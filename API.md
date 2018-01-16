@@ -37,18 +37,18 @@
 `status: 200`
 ```JSON
 { 
-  "_id" : ObjectId("5a5d4b287a813f83b4332760"),
-  "title" : "Batman Beyond",
-  "description" : "Batman Beyond set",
-  "condition" : "used",
-  "category" : "batman",
-  "username" : "Gerty Smith",
-  "email" : "gerty@bestbuds.com",
-  "zipCode" : "55105",
-  "legoSetCode" : "13452",
-  "imageUrl" : "",
-  "createdAt" : ISODate("2018-01-16T00:45:28.919Z"),
-  "__v" : 0 
+    "_id" : ObjectId("5a5d4b287a813f83b4332760"),
+    "title" : "Batman Beyond",
+    "description" : "Batman Beyond set",
+    "condition" : "used",
+    "category" : "batman",
+    "username" : "Gerty Smith",
+    "email" : "gerty@bestbuds.com",
+    "zipCode" : "55105",
+    "legoSetCode" : "13452",
+    "imageUrl" : "",
+    "createdAt" : ISODate("2018-01-16T00:45:28.919Z"),
+    "__v" : 0 
 }
 ```
 
