@@ -69,7 +69,7 @@
 
 #### Request Format to get a specific listing
 ```JSON
-http://localhost:8080/listings/?_id=5a5d4b287a813f83b4332760
+"http://localhost:8080/listings/?_id=5a5d4b287a813f83b4332760"
 ```
 
 #### Response Format
@@ -96,9 +96,7 @@ http://localhost:8080/listings/?_id=5a5d4b287a813f83b4332760
 
 #### Request Format to get listings from a category
 ```JSON
-{
-  "category": "Star Wars"
-}
+"http://localhost:8080/listings/?category=Star+Wars"
 ```
 
 #### Response Format
@@ -136,27 +134,4 @@ http://localhost:8080/listings/?_id=5a5d4b287a813f83b4332760
     }
 ]
 ```
-
-## Delete a Listing
-
-`/listings` DELETE
-
-#### Parameters
-
-| param |   description   | data type | examples | required |
-|------------|-----------|------------|-----------|-----------|
-| ___id__ |  The id of the listing to be deleted | String | 5a590b8868bfac731cec4d85 | true |
-
-
-#### Request Format
-```JSON
-{
-  "_id": "5a590b8868bfac731cec4d85"
-}
-
-```
-#### Response Format
-
-`status: 201`
-
 
