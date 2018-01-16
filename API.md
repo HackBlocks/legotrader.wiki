@@ -54,7 +54,7 @@
 
 
 ## Get Listings
-`/listings` GET
+`https://localhost:8080/listins?_id=5a5d4b287a813f83b4332760` GET
 returns an array of listings. The results can be filtered by _id, category, zip code, or legoSetCode
 
 
