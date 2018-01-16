@@ -164,15 +164,16 @@
 7. Start the node server by running ```npm run server-dev```
 
 ## Next Phase Features
-* User Login & Account
+* User Login
+* User Account management
 * OAuth via Passport
-* CRUD functionality for users
-* Create, Read, Update, Delete listings
-* User Profile 
+* Allow users to create, read, update, delete listings
 * Dynamic searching 
 * Page refresh capability
+* Allow multiple categories for a listing
 * Use mapping API to utilize location information 
 * Chat 
 * “Build” meetups
 * Enhanced UI
+* More robust form validation
 
